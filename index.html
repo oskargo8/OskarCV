@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oskar Gołębiowski – CV</title>
+  <meta name="description" content="Oskar Gołębiowski – AML, financial data analysis, risk modelling, process automation. Lublin, Poland.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div>
+      <h1>Oskar Gołębiowski</h1>
+      <p class="headline">AML · Financial Data Analysis · Risk Modelling · Process Automation</p>
+      <div class="contact">
+        <span>📍 Lublin, Poland</span>
+        <a href="mailto:oskargo2014@gmail.com">✉ oskargo2014@gmail.com</a>
+        <a href="https://github.com/oskargo8">⌂ github.com/oskargo8</a>
+      </div>
+    </div>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="index.html" class="active" lang="en">EN</a>
+      <a href="pl.html" lang="pl">PL</a>
+      <button class="btn print-btn" onclick="window.print()">PDF</button>
+    </nav>
+  </header>
+
+  <div class="grid">
+    <main>
+      <section>
+        <h2>Profile</h2>
+        <p class="summary">
+          Analyst by education (Quantitative Methods in Economics &amp; Information Systems, SGH) and by passion.
+          Experience across financial risk modelling (mBank), customer master data management (Danone) and
+          Accounts Payable operations (Publicis Re:Sources), now working in Anti-Money Laundering at PwC.
+          I combine quantitative methods with hands-on data work in SQL, Python, SAS, R and Excel/VBA, and I like
+          automating repetitive processes. Recipient of the Minister of Education Award (2023).
+        </p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li class="current">
+            <div class="role-head">
+              <h3>Anti-Money Laundering (AML) <span class="badge">CURRENT</span></h3>
+              <span class="dates">Nov 2026 – present</span>
+            </div>
+            <div class="org">PwC · Lublin</div>
+            <!-- TODO: add job title and key responsibilities -->
+            <ul>
+              <li>Member of the AML team in PwC's Lublin office.</li>
+            </ul>
+          </li>
+
+          <li>
+            <div class="role-head">
+              <h3>Junior Accounts Payable Specialist</h3>
+              <span class="dates">Mar 2026 – Oct 2026</span>
+            </div>
+            <div class="org">Publicis Re:Sources (Publicis Groupe) · Lublin</div>
+            <ul>
+              <li>Processed and verified supplier invoices, mostly media-related (Google, DV360, Meta, Criteo, Amazon), across PLN, EUR, USD, GBP, DKK, NOK and HUF.</li>
+              <li>Performed invoice-to-spot reconciliation using Campaign IDs and PO/DO references; investigated discrepancies, duplicates and misallocations.</li>
+              <li>Handled reallocations, reversals, rejections and credit notes, communicating in English with international stakeholders.</li>
+              <li>Built a Power Automate Desktop workflow linking Excel input with repetitive operations in Starscape, including exception handling.</li>
+            </ul>
+            <a class="more" href="publicis-resources.html">Full scope of work →</a>
+          </li>
+
+          <li>
+            <div class="role-head">
+              <h3>Master Data Specialist</h3>
+              <span class="dates">Nov 2024 – Nov 2025</span>
+            </div>
+            <div class="org">Danone</div>
+            <ul>
+              <li>Managed the full lifecycle of Customer Master Data (bank, address and sales data) and complex customer hierarchies in SAP ERP and Orsoft, using SAS, Excel and RStudio.</li>
+              <li>Automated data cleansing and inconsistency detection on large datasets in R, raising record quality and compliance with Danone's global standards.</li>
+            </ul>
+          </li>
+
+          <li>
+            <div class="role-head">
+              <h3>Junior Specialist – Financial Risk Modelling Team</h3>
+              <span class="dates">Mar 2022 – Nov 2024</span>
+            </div>
+            <div class="org">mBank</div>
+            <ul>
+              <li>Automated monitoring of credit scoring models: comprehensive Excel reports covering Gini, calibration and variable significance.</li>
+              <li>Verified model stability over time and correctness of score assignment, with data processing in Python and SAS.</li>
+              <li>Worked closely with IT on dedicated tools extending analytical capabilities for financial data.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <div class="role-head">
+              <h3>MA, Business Analytics (Analityka Gospodarcza)</h3>
+              <span class="dates">thesis defence 2027</span>
+            </div>
+            <div class="org">Maria Curie-Skłodowska University (UMCS) · Lublin</div>
+            <p style="margin:4px 0 0">Thesis: machine-learning models for predicting football results – La Liga 2026/27 season.</p>
+          </li>
+          <li>
+            <div class="role-head">
+              <h3>BA, Quantitative Methods in Economics &amp; Information Systems</h3>
+              <span class="dates">2022</span>
+            </div>
+            <div class="org">SGH Warsaw School of Economics · Warsaw</div>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="project">
+          <h3>La Liga 2026/27 match prediction <span class="dates">· 2026–2027</span></h3>
+          <p>Master's thesis project: reproducible pipeline comparing Elo, Dixon–Coles, logistic regression and LightGBM for 1X2 and goal forecasts, with Monte Carlo season simulation, walk-forward validation and a live, ex-ante evaluation.</p>
+          <div class="stack">Python · scikit-learn · LightGBM · SHAP · GitHub Actions</div>
+        </div>
+        <div class="project">
+          <h3>Autoencoder anomaly detection <span class="dates">· 2024</span></h3>
+          <p>Trained an autoencoder to reconstruct typical records, then flagged anomalies by reconstruction error – separating normal from suspicious cases without labels.</p>
+          <div class="stack">Python · PySpark · Databricks</div>
+        </div>
+        <div class="project">
+          <h3>Analysis of Polish ultramarathons <span class="dates">· 2023</span></h3>
+          <p>Participant demographics, market trends and performance metrics, with a final report and recommendations for race organisers.</p>
+          <div class="stack">Python · statistics · data visualisation</div>
+        </div>
+        <div class="project">
+          <h3>Online sports retail revenue forecast <span class="dates">· 2023</span></h3>
+          <p>Revenue forecasting from historical data and market trends, predictive models and decision-support reporting.</p>
+          <div class="stack">Python · SQL</div>
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <section>
+        <h2>Skills</h2>
+        <h4>Data &amp; programming</h4>
+        <ul class="tags">
+          <li>SQL (advanced)</li><li>Python</li><li>pandas</li><li>PySpark</li><li>SAS</li><li>R / RStudio</li><li>Databricks</li>
+        </ul>
+        <h4>Excel &amp; automation</h4>
+        <ul class="tags">
+          <li>Excel (advanced)</li><li>VBA / macros</li><li>Power Automate Desktop</li><li>RPA</li>
+        </ul>
+        <h4>Systems</h4>
+        <ul class="tags">
+          <li>SAP ERP</li><li>Starscape</li><li>Orsoft</li>
+        </ul>
+        <h4>Domain</h4>
+        <ul class="tags">
+          <li>AML</li><li>Credit risk models</li><li>Model monitoring</li><li>Master Data Management</li><li>Accounts Payable</li><li>Reconciliation</li><li>Anomaly detection</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <ul class="plain">
+          <li>Polish <span class="lvl">native</span></li>
+          <li>Polish Sign Language <span class="lvl">native</span></li>
+          <li>English <span class="lvl">C1</span></li>
+          <li>German <span class="lvl">B2</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Award</h2>
+        <div class="award">🏅 <strong>Minister of Education Award</strong> (2023) for educational achievements.</div>
+      </section>
+    </aside>
+  </div>
+</div>
+<footer>Last updated: December 2026</footer>
+</body>
+</html>
