@@ -1,6 +1,6 @@
 # Oskar Gołębiowski – CV online
 
-Wirtualne CV publikowane przez GitHub Pages: **https://oskargo8.github.io/oskarcv/**
+Wirtualne CV publikowane przez GitHub Pages: **https://oskargo8.github.io/OskarCV/**
 
 | Plik | Zawartość |
 |---|---|
