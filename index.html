@@ -32,11 +32,11 @@
       <section>
         <h2>Profile</h2>
         <p class="summary">
-          Analyst by education (Quantitative Methods in Economics &amp; Information Systems, SGH) and by passion.
-          Experience across financial risk modelling (mBank), customer master data management (Danone) and
+          Analyst by education and by passion: BA in Quantitative Methods in Economics &amp; Information Systems (SGH),
+          currently completing two master's degrees – Big Data at SGH and Business Analytics at UMCS. Experience across financial risk modelling (mBank), customer master data management (Danone) and
           Accounts Payable operations (Publicis Re:Sources), now working in Anti-Money Laundering at PwC.
           I combine quantitative methods with hands-on data work in SQL, Python, SAS, R and Excel/VBA, and I like
-          automating repetitive processes. Recipient of the Minister of Education Award (2023).
+          building tools that automate repetitive work. Recipient of the Minister of Education Award (2025).
         </p>
       </section>
 
@@ -100,10 +100,17 @@
       <section>
         <h2>Education</h2>
         <ol class="timeline">
-          <li>
+          <li class="current">
+            <div class="role-head">
+              <h3>MSc, Big Data</h3>
+              <span class="dates">in progress</span>
+            </div>
+            <div class="org">SGH Warsaw School of Economics · Warsaw</div>
+          </li>
+          <li class="current">
             <div class="role-head">
               <h3>MA, Business Analytics (Analityka Gospodarcza)</h3>
-              <span class="dates">thesis defence 2027</span>
+              <span class="dates">in progress · defence 2027</span>
             </div>
             <div class="org">Maria Curie-Skłodowska University (UMCS) · Lublin</div>
             <p style="margin:4px 0 0">Thesis: machine-learning models for predicting football results – La Liga 2026/27 season.</p>
@@ -122,7 +129,22 @@
         <h2>Projects</h2>
         <article class="project">
           <div class="role-head">
-            <h3>La Liga 2026/27 match prediction · <span class="kind">Master's thesis</span></h3>
+            <h3>Deutsch 15 Minuten – business German learning app · <span class="kind">personal project</span></h3>
+            <span class="dates">2026</span>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>JavaScript</li><li>HTML / CSS</li><li>Web Speech API</li><li>localStorage</li><li>GitHub Gist API</li><li>AWS Amplify</li><li>AWS Lambda (Node.js 22)</li><li>Amazon Bedrock – Claude</li><li>CloudFormation</li><li>IAM</li><li>AWS Budgets</li><li>esbuild</li><li>Bash / AWS CLI</li>
+          </ul>
+          <ul>
+            <li>Single-page web app for a daily 15-minute session of business German (B2–C1): 130+ phrases, 115 der/die/das nouns, 114 word-order and style sentences (weil/dass, verbs with prepositions, Konjunktiv II, Funktionsverbgefüge), cases, tenses, passive voice and reading texts with questions and quizzes.</li>
+            <li>Own spaced-repetition scheduler in <b>JavaScript</b>: per-phrase ease factor, daily review limit, intervals up to 180 days and grades capped by how much of the answer was actually typed; pronunciation through the <b>Web Speech API</b>; a log of typical mistakes that come back as exercises.</li>
+            <li>Progress saved in <b>localStorage</b> and synced between laptop and phone via a private <b>GitHub Gist</b>, merging two offline states without losing progress; JSON backup and restore.</li>
+            <li>Open answers to reading texts are checked by <b>Claude in Amazon Bedrock</b> through an <b>AWS Lambda</b> function (Function URL, structured JSON output, fallback model), deployed with a one-command <b>Bash / AWS CLI</b> script that creates the <b>IAM</b> role and a cost alert; hosted on <b>AWS Amplify</b>, about 1–2 cents per check.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>La Liga 2026/27 match prediction · <span class="kind">Master's thesis, UMCS</span></h3>
             <span class="dates">2026 – 2027</span>
           </div>
           <ul class="tech" aria-label="Technologies">
@@ -137,45 +159,33 @@
         </article>
         <article class="project">
           <div class="role-head">
-            <h3>Autoencoder anomaly detection</h3>
-            <span class="dates">2024</span>
+            <h3>Unsupervised anomaly detection with an autoencoder · <span class="kind">Big Data, SGH</span></h3>
+            <span class="dates">2025</span>
           </div>
           <ul class="tech" aria-label="Technologies">
-            <li>Python</li><li>PySpark</li><li>Databricks</li><li>Autoencoder</li><li>Unsupervised learning</li>
+            <li>Python</li><li>PySpark</li><li>TensorFlow / Keras</li><li>NumPy</li><li>pandas</li><li>matplotlib</li><li>seaborn</li><li>Databricks</li>
           </ul>
           <ul>
-            <li>Large-scale data preparation with <b>PySpark</b> on <b>Databricks</b>.</li>
-            <li>Trained an <b>autoencoder</b> neural network in <b>Python</b> to reconstruct typical records; anomalies flagged by high reconstruction error.</li>
-            <li>Separates normal from suspicious cases without labelled data – the same idea used in fraud and AML screening.</li>
+            <li><b>Keras</b> autoencoder trained on normal records; the anomaly score is the reconstruction error (MSE). Tuned the architecture (latent size, dropout only in the encoder, epochs).</li>
+            <li>Distributed scoring on Spark workers with <b>PySpark</b> <code>mapInPandas</code>; the model is shipped as a list of weights, avoiding Keras serialisation overhead.</li>
+            <li>Robust threshold median + K·MAD: raising K from 3 to 30 lifted precision from 4.8% to 99.85% at 94.8% recall, cutting false positives from ~41,000 to 3.</li>
           </ul>
+          <a class="more" href="https://github.com/oskargo8/projekt_Autoenkoder">Code on GitHub →</a>
         </article>
         <article class="project">
           <div class="role-head">
-            <h3>Analysis of Polish ultramarathons</h3>
+            <h3>Optimizing online sports retail revenue · <span class="kind">SQL case study</span></h3>
             <span class="dates">2023</span>
           </div>
           <ul class="tech" aria-label="Technologies">
-            <li>Python</li><li>Statistical analysis</li><li>Data visualisation</li><li>Reporting</li>
+            <li>SQL</li><li>PostgreSQL</li><li>Jupyter</li>
           </ul>
           <ul>
-            <li>Extracted and cleaned raw race results in <b>Python</b>.</li>
-            <li>Statistical analysis of participant demographics, market trends and performance metrics, presented in visualisations.</li>
-            <li>Final report with key insights and recommendations for race organisers.</li>
+            <li>Product analyst case on 3,000+ products of an online sports retailer, joining product, pricing, review and traffic tables in <b>PostgreSQL</b>.</li>
+            <li>Data-quality checks, price bands with <code>CASE</code>, revenue and discount analysis by brand, correlation between reviews and revenue, and trends over time.</li>
+            <li>Recommendations on pricing and discount policy to increase revenue.</li>
           </ul>
-        </article>
-        <article class="project">
-          <div class="role-head">
-            <h3>Online sports retail revenue forecast</h3>
-            <span class="dates">2023</span>
-          </div>
-          <ul class="tech" aria-label="Technologies">
-            <li>Python</li><li>SQL</li><li>Predictive modelling</li><li>Forecasting</li><li>Data visualisation</li>
-          </ul>
-          <ul>
-            <li>Data manipulation on large datasets with <b>SQL</b> and <b>Python</b>.</li>
-            <li>Predictive models estimating future revenue from historical data and market trends.</li>
-            <li>Reports and visualisations supporting strategic planning and business decisions.</li>
-          </ul>
+          <a class="more" href="https://github.com/oskargo8/online_sports_retail">Code on GitHub →</a>
         </article>
       </section>
     </main>
@@ -185,7 +195,7 @@
         <h2>Skills</h2>
         <h4>Data &amp; programming</h4>
         <ul class="tags">
-          <li>SQL (advanced)</li><li>Python</li><li>pandas</li><li>PySpark</li><li>SAS</li><li>R / RStudio</li><li>Databricks</li>
+          <li>SQL (advanced)</li><li>Python</li><li>pandas</li><li>PySpark</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>SAS</li><li>R / RStudio</li><li>JavaScript</li><li>Databricks</li>
         </ul>
         <h4>Excel &amp; automation</h4>
         <ul class="tags">
@@ -193,7 +203,7 @@
         </ul>
         <h4>Systems</h4>
         <ul class="tags">
-          <li>SAP ERP</li><li>Starscape</li><li>Orsoft</li>
+          <li>SAP ERP</li><li>Starscape</li><li>Orsoft</li><li>AWS (Lambda, Bedrock, Amplify)</li><li>Git / GitHub Actions</li>
         </ul>
         <h4>Domain</h4>
         <ul class="tags">
@@ -208,12 +218,13 @@
           <li>Polish Sign Language <span class="lvl">native</span></li>
           <li>English <span class="lvl">C1</span></li>
           <li>German <span class="lvl">B2</span></li>
+          <li>Spanish <span class="lvl">A1</span></li>
         </ul>
       </section>
 
       <section>
         <h2>Award</h2>
-        <div class="award">🏅 <strong>Minister of Education Award</strong> (2023) for educational achievements.</div>
+        <div class="award">🏅 <strong>Minister of Education Award</strong> (2025) for educational achievements.</div>
       </section>
     </aside>
   </div>
