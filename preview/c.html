@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oskar Gołębiowski – CV · preview C · Poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Space+Mono:wght@400;700&display=swap">
+<style>
+*{box-sizing:border-box} body{margin:0} a{color:inherit} h1,h2,h3,h4,p{margin:0}
+ul{margin:0;padding:0} .tech,.tags,.contact,.actions,.langs{list-style:none}
+.preview-tag{position:fixed;right:14px;bottom:14px;padding:6px 12px;border-radius:999px;font:600 12px/1 system-ui;background:#000;color:#fff;opacity:.75}
+.prompt{display:none}
+@media print{.preview-tag,.actions{display:none!important}}
+
+/* ===== C · POSTER – Swiss grid, cobalt on stone ===== */
+body.c{background:#e9e7e1;color:#111;font:15.5px/1.6 'Archivo',system-ui,sans-serif;font-stretch:100%}
+.c .page{max-width:1200px;margin:0 auto;padding:40px 48px 72px;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+.c .top{grid-column:1/-1;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;padding-bottom:28px;border-bottom:8px solid #111;position:relative}
+.c h1{grid-column:1/-1;font:800 clamp(56px,10.5vw,138px)/.84 'Archivo',sans-serif;font-stretch:72%;text-transform:uppercase;letter-spacing:-.02em;margin-top:40px}
+.c h1 .last{display:block;color:#2633ff}
+.c .headline{grid-column:1/8;margin-top:22px;font:600 20px/1.35 'Archivo';font-stretch:90%}
+.c .contact{grid-column:9/-1;margin-top:22px;font:500 13px/1.8 'Space Mono',monospace;text-align:right}
+.c .contact a{text-decoration:none;border-bottom:2px solid #2633ff}
+.c .actions{position:absolute;top:0;right:0;display:flex;gap:0;border:2px solid #111}
+.c .actions a{font:700 12px 'Space Mono',monospace;text-decoration:none;padding:6px 12px}.c .actions a+a{border-left:2px solid #111}
+.c .actions a.on{background:#111;color:#e9e7e1}
+.c main{grid-column:1/9}.c .side{grid-column:9/-1;padding-top:40px}
+.c .sec{padding-top:40px}
+.c h2{display:flex;align-items:baseline;gap:12px;font:800 14px 'Archivo';font-stretch:80%;letter-spacing:.12em;text-transform:uppercase;border-top:3px solid #111;padding-top:8px;margin-bottom:18px}
+.c h2 .num{font:700 12px 'Space Mono',monospace;color:#2633ff}
+.c .lede{font:500 24px/1.38 'Archivo';font-stretch:92%;letter-spacing:-.005em}
+.c .entry{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:16px 0;border-top:1px solid #b9b6ad}
+.c .sec h2+.entry{border-top:0;padding-top:0}
+.c .when{font:700 13px/1.4 'Space Mono',monospace;color:#2633ff}
+.c h3{font:800 21px/1.2 'Archivo';font-stretch:85%;text-transform:uppercase;letter-spacing:.005em}
+.c .badge{font:700 10.5px 'Space Mono',monospace;background:#2633ff;color:#fff;padding:2px 6px;vertical-align:3px}
+.c .kind{display:inline-block;font:600 12px 'Space Mono',monospace;text-transform:uppercase;margin-top:2px;color:#555}
+.c .org{font-weight:600;margin-top:2px}
+.c .note{margin-top:4px}
+.c .pts{margin-top:8px;padding-left:18px}.c .pts li{margin:4px 0}.c .pts li::marker{content:'■  ';font-size:9px;color:#2633ff}
+.c b{font-weight:700;background:linear-gradient(transparent 62%,#c9cdff 62%)}
+.c code{font:12.5px 'Space Mono',monospace}
+.c .tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.c .tech li{font:700 11px/1 'Space Mono',monospace;text-transform:uppercase;letter-spacing:.02em;padding:6px 8px;background:#111;color:#e9e7e1}
+.c .tech li:first-child{background:#2633ff}
+.c .more{display:inline-block;margin-top:10px;font:700 12px 'Space Mono',monospace;text-transform:uppercase;text-decoration:none;border-bottom:2px solid #2633ff}
+.c .side .sec:first-child{padding-top:0}
+.c h4{font:700 12px 'Space Mono',monospace;text-transform:uppercase;margin:14px 0 6px;color:#555}
+.c .tags{display:flex;flex-wrap:wrap;gap:5px}.c .tags li{font-size:13px;font-weight:600;padding:2px 8px;border:2px solid #111}
+.c .langs li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #b9b6ad;font-weight:600}
+.c .lvl{font:700 13px 'Space Mono',monospace;color:#2633ff}
+.c .award{font:800 26px/1.05 'Archivo';font-stretch:75%;text-transform:uppercase}.c .award strong{color:#2633ff;display:block}
+@media(max-width:900px){.c .page{display:block;padding:28px 20px}.c .top{display:block}.c .contact{text-align:left}.c .entry{grid-template-columns:1fr;gap:2px}.c .side{padding-top:0}}
+@media print{body.c{background:#fff;font-size:10pt}.c h1{font-size:64pt}.c .entry{break-inside:avoid}}
+</style></head>
+<body class="c"><div class="page">
+<header class="top">
+  <div class="prompt">oskar@cv:~$ whoami</div>
+  <h1><span class="first">Oskar</span> <span class="last">Gołębiowski</span></h1>
+  <p class="headline">AML · Financial Data Analysis · Risk Modelling · Process Automation</p>
+  <ul class="contact"><li>Lublin, Poland</li><li><a href="mailto:oskargo2014@gmail.com">oskargo2014@gmail.com</a></li><li><a href="https://github.com/oskargo8">github.com/oskargo8</a></li></ul>
+  <nav class="actions"><a class="on" href="#">EN</a><a href="#">PL</a><a href="#" onclick="window.print();return false">PDF</a></nav>
+</header>
+<main>
+  <section class="sec profile"><h2><span class="num">01</span> Profile</h2><p class="lede">Analyst by education and by passion: BA in Quantitative Methods (SGH), currently completing two master's degrees – Big Data at SGH and Business Analytics at UMCS. Experience across financial risk modelling (mBank), customer master data (Danone) and Accounts Payable (Publicis Re:Sources), now in Anti-Money Laundering at PwC. I combine quantitative methods with hands-on work in SQL, Python, SAS, R and Excel/VBA, and I build tools that automate repetitive work.</p></section>
+  <section class="sec"><h2><span class="num">02</span> Experience</h2><article class="entry current">
+  <div class="when">Nov 2026 – present</div>
+  <div class="what"><h3>Anti-Money Laundering (AML) <span class="badge">now</span></h3><div class="org">PwC · Financial Crime Unit · Lublin</div><ul class='pts'><li>Member of PwC's Financial Crime Unit, delivering AML/KYC services for international financial institutions.</li><li>Review and validate KYC profiles and AML alerts, analysing client data to assess money-laundering risk in line with regulatory requirements.</li><li>Document findings and escalate potentially suspicious activity according to client AML procedures.</li></ul></div>
+</article><article class="entry">
+  <div class="when">Mar 2026 – Oct 2026</div>
+  <div class="what"><h3>Junior Accounts Payable Specialist </h3><div class="org">Publicis Re:Sources · Lublin</div><ul class='pts'><li>Processed and verified supplier invoices, mostly media-related (Google, DV360, Meta, Criteo, Amazon), across PLN, EUR, USD, GBP, DKK, NOK and HUF.</li><li>Performed invoice-to-spot reconciliation using Campaign IDs and PO/DO references; investigated discrepancies, duplicates and misallocations.</li><li>Handled reallocations, reversals, rejections and credit notes, communicating in English with international stakeholders.</li><li>Built a Power Automate Desktop workflow linking Excel input with repetitive operations in Starscape, including exception handling.</li></ul><ul class="tech"><li>Excel</li><li>VBA</li><li>Power Automate Desktop</li><li>SAP</li><li>Starscape</li></ul></div>
+</article><article class="entry">
+  <div class="when">Nov 2024 – Nov 2025</div>
+  <div class="what"><h3>Master Data Specialist </h3><div class="org">Danone</div><ul class='pts'><li>Managed the full lifecycle of Customer Master Data (bank, address and sales data) and complex customer hierarchies in SAP ERP and Orsoft.</li><li>Automated data cleansing and inconsistency detection on large datasets in R, raising record quality and compliance with Danone's global standards.</li></ul><ul class="tech"><li>SAP ERP</li><li>Orsoft</li><li>SAS</li><li>R</li><li>Excel</li></ul></div>
+</article><article class="entry">
+  <div class="when">Mar 2022 – Nov 2024</div>
+  <div class="what"><h3>Junior Specialist – Financial Risk Modelling </h3><div class="org">mBank</div><ul class='pts'><li>Automated monitoring of credit scoring models: comprehensive Excel reports covering Gini, calibration and variable significance.</li><li>Verified model stability over time and correctness of score assignment, with data processing in Python and SAS.</li><li>Worked closely with IT on dedicated tools extending analytical capabilities for financial data.</li></ul><ul class="tech"><li>Python</li><li>SAS</li><li>Excel</li></ul></div>
+</article></section>
+  <section class="sec"><h2><span class="num">03</span> Projects</h2><article class="entry">
+  <div class="when">2026</div>
+  <div class="what"><h3>Deutsch 15 Minuten – business German learning app </h3><span class="kind">personal project</span><ul class="tech"><li>JavaScript</li><li>HTML / CSS</li><li>Web Speech API</li><li>localStorage</li><li>GitHub Gist API</li><li>AWS Amplify</li><li>AWS Lambda (Node.js 22)</li><li>Amazon Bedrock – Claude</li><li>CloudFormation</li><li>IAM</li><li>AWS Budgets</li><li>esbuild</li><li>Bash / AWS CLI</li></ul><ul class='pts'><li>Single-page web app for a daily 15-minute session of business German (B2–C1): 130+ phrases, 115 der/die/das nouns, 114 word-order and style sentences (weil/dass, verbs with prepositions, Konjunktiv II, Funktionsverbgefüge), cases, tenses, passive voice and reading texts with questions and quizzes.</li><li>Own spaced-repetition scheduler in <b>JavaScript</b>: per-phrase ease factor, daily review limit, intervals up to 180 days and grades capped by how much of the answer was actually typed; pronunciation through the <b>Web Speech API</b>; a log of typical mistakes that come back as exercises.</li><li>Progress saved in <b>localStorage</b> and synced between laptop and phone via a private <b>GitHub Gist</b>, merging two offline states without losing progress; JSON backup and restore.</li><li>Open answers to reading texts are checked by <b>Claude in Amazon Bedrock</b> through an <b>AWS Lambda</b> function (Function URL, structured JSON output, fallback model), deployed with a one-command <b>Bash / AWS CLI</b> script that creates the <b>IAM</b> role and a cost alert; hosted on <b>AWS Amplify</b>, about 1–2 cents per check.</li></ul></div>
+</article><article class="entry">
+  <div class="when">2026 – 2027</div>
+  <div class="what"><h3>La Liga 2026/27 match prediction </h3><span class="kind">Master's thesis, UMCS</span><ul class="tech"><li>Python</li><li>pandas</li><li>NumPy</li><li>SciPy</li><li>scikit-learn</li><li>LightGBM</li><li>matplotlib</li><li>pytest</li><li>GitHub Actions</li></ul><ul class='pts'><li>Data pipeline in <b>Python / pandas</b> merging match results, shot statistics and squad market values into leak-free pre-match features.</li><li>Compared Elo and a Dixon–Coles model (maximum likelihood in <b>SciPy</b>) with logistic regression (<b>scikit-learn</b>) and gradient boosting (<b>LightGBM</b>); walk-forward validation, RPS, log-loss, Brier score and calibration.</li><li>Monte Carlo simulation of the final league table in <b>NumPy</b>; charts in <b>matplotlib</b>.</li><li>Automated with <b>GitHub Actions</b> (forecast update twice a week, tests in <b>pytest</b>); forecasts are committed before the matches, so the evaluation is fully ex ante.</li></ul></div>
+</article><article class="entry">
+  <div class="when">2025</div>
+  <div class="what"><h3>Unsupervised anomaly detection with an autoencoder </h3><span class="kind">Big Data, SGH</span><ul class="tech"><li>Python</li><li>PySpark</li><li>TensorFlow / Keras</li><li>NumPy</li><li>pandas</li><li>matplotlib</li><li>seaborn</li><li>Databricks</li></ul><ul class='pts'><li><b>Keras</b> autoencoder trained on normal records; the anomaly score is the reconstruction error (MSE). Tuned the architecture (latent size, dropout only in the encoder, epochs).</li><li>Distributed scoring on Spark workers with <b>PySpark</b> <code>mapInPandas</code>; the model is shipped as a list of weights, avoiding Keras serialisation overhead.</li><li>Robust threshold median + K·MAD: raising K from 3 to 30 lifted precision from 4.8% to 99.85% at 94.8% recall, cutting false positives from ~41,000 to 3.</li></ul><a class="more" href="https://github.com/oskargo8/projekt_Autoenkoder">code on GitHub →</a></div>
+</article><article class="entry">
+  <div class="when">2023</div>
+  <div class="what"><h3>Optimizing online sports retail revenue </h3><span class="kind">SQL case study</span><ul class="tech"><li>SQL</li><li>PostgreSQL</li><li>Jupyter</li></ul><ul class='pts'><li>Product analyst case on 3,000+ products of an online sports retailer, joining product, pricing, review and traffic tables in <b>PostgreSQL</b>.</li><li>Data-quality checks, price bands with <code>CASE</code>, revenue and discount analysis by brand, correlation between reviews and revenue, and trends over time.</li><li>Recommendations on pricing and discount policy to increase revenue.</li></ul><a class="more" href="https://github.com/oskargo8/online_sports_retail">code on GitHub →</a></div>
+</article></section>
+  <section class="sec"><h2><span class="num">04</span> Education</h2><article class="entry current">
+  <div class="when">in progress</div>
+  <div class="what"><h3>MSc, Big Data </h3><div class="org">SGH Warsaw School of Economics</div></div>
+</article><article class="entry current">
+  <div class="when">in progress · defence 2027</div>
+  <div class="what"><h3>MA, Business Analytics </h3><div class="org">Maria Curie-Skłodowska University (UMCS), Lublin</div><p class="note">Thesis: machine-learning models for predicting football results – La Liga 2026/27.</p></div>
+</article><article class="entry">
+  <div class="when">2022</div>
+  <div class="what"><h3>BA, Quantitative Methods in Economics &amp; Information Systems </h3><div class="org">SGH Warsaw School of Economics</div></div>
+</article></section>
+</main>
+<aside class="side">
+  <section class="sec"><h2><span class="num">05</span> Skills</h2><div class="skgroup"><h4>Data &amp; programming</h4><ul class="tags"><li>SQL</li><li>Python</li><li>pandas</li><li>PySpark</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>SAS</li><li>R</li><li>JavaScript</li><li>Databricks</li></ul></div><div class="skgroup"><h4>Excel &amp; automation</h4><ul class="tags"><li>Excel (advanced)</li><li>VBA / macros</li><li>Power Automate Desktop</li><li>RPA</li></ul></div><div class="skgroup"><h4>Systems &amp; cloud</h4><ul class="tags"><li>SAP ERP</li><li>Starscape</li><li>Orsoft</li><li>AWS Lambda · Bedrock · Amplify</li><li>Git / GitHub Actions</li></ul></div><div class="skgroup"><h4>Domain</h4><ul class="tags"><li>AML / KYC</li><li>Credit risk models</li><li>Model monitoring</li><li>Master data</li><li>Accounts Payable</li><li>Anomaly detection</li></ul></div></section>
+  <section class="sec"><h2><span class="num">06</span> Languages</h2><ul class="langs"><li><span>Polish</span><span class='lvl'>native</span></li><li><span>Polish Sign Language</span><span class='lvl'>native</span></li><li><span>English</span><span class='lvl'>C1</span></li><li><span>German</span><span class='lvl'>B2</span></li><li><span>Spanish</span><span class='lvl'>A1</span></li></ul></section>
+  <section class="sec"><h2><span class="num">07</span> Award</h2><p class="award"><strong>Minister of Education Award</strong> 2025 · for educational achievements</p></section>
+</aside>
+</div>
+<div class="preview-tag">Preview C · Poster</div>
+</body></html>

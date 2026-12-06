@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oskar Gołębiowski – CV · preview B · Ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box} body{margin:0} a{color:inherit} h1,h2,h3,h4,p{margin:0}
+ul{margin:0;padding:0} .tech,.tags,.contact,.actions,.langs{list-style:none}
+.preview-tag{position:fixed;right:14px;bottom:14px;padding:6px 12px;border-radius:999px;font:600 12px/1 system-ui;background:#000;color:#fff;opacity:.75}
+.prompt{display:none}
+@media print{.preview-tag,.actions{display:none!important}}
+
+/* ===== B · LEDGER – dark data terminal, amber + teal ===== */
+body.b{background:#0e1012;color:#d8d3c6;font:15.5px/1.65 'IBM Plex Sans',system-ui,sans-serif}
+.b .page{display:grid;grid-template-columns:340px 1fr;min-height:100vh;max-width:1280px;margin:0 auto}
+.b .top{grid-column:1;grid-row:1;padding:56px 36px 28px}
+.b .side{grid-column:1;grid-row:2;padding:0 36px 56px;align-self:start}
+.b main{grid-column:2;grid-row:1/span 2;padding:56px 56px 72px;border-left:1px solid #22262a;background:#121518}
+.b .prompt{display:block;font:500 12.5px 'JetBrains Mono',monospace;color:#5fd3bc;margin-bottom:18px}
+.b .prompt::after{content:'▍';margin-left:4px;color:#ffb547;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.b h1{font:700 40px/1.05 'JetBrains Mono',monospace;letter-spacing:-.03em;color:#f2ede1}
+.b h1 .last{display:block;color:#ffb547}
+.b .headline{margin-top:14px;font-size:14px;color:#9aa0a6}
+.b .contact{margin-top:22px;font:13px/1.9 'JetBrains Mono',monospace;color:#9aa0a6}
+.b .contact li::before{content:'→ ';color:#5fd3bc}.b .contact a{text-decoration:none;border-bottom:1px dashed #3a4046}
+.b .actions{display:flex;gap:8px;margin-top:22px}
+.b .actions a{font:600 12px 'JetBrains Mono',monospace;text-decoration:none;padding:5px 11px;border:1px solid #2d3237;border-radius:4px;color:#9aa0a6}
+.b .actions a.on{background:#ffb547;border-color:#ffb547;color:#0e1012}
+.b .sec+.sec{margin-top:44px}
+.b h2{display:flex;align-items:center;gap:12px;font:600 12.5px 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:lowercase;color:#5fd3bc;margin-bottom:20px}
+.b h2 .num{color:#ffb547}.b h2::after{content:'';flex:1;height:1px;background:#262b30}
+.b .side h2{margin-bottom:14px}
+.b .lede{font-size:17px;line-height:1.7;color:#e7e2d6}
+.b .entry{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:18px 0;border-top:1px dashed #262b30}
+.b .entry:first-of-type{border-top:0;padding-top:0}
+.b .when{font:12.5px/1.8 'JetBrains Mono',monospace;color:#7d848b}
+.b .entry.current .when{color:#ffb547}
+.b h3{font:600 17.5px/1.35 'IBM Plex Sans';color:#f2ede1}
+.b .badge{font:600 10.5px 'JetBrains Mono',monospace;color:#0e1012;background:#5fd3bc;border-radius:3px;padding:1px 6px;vertical-align:2px}
+.b .kind{display:inline-block;font:12px 'JetBrains Mono',monospace;color:#5fd3bc;margin-top:2px}
+.b .org{font:13px 'JetBrains Mono',monospace;color:#9aa0a6;margin-top:2px}
+.b .note{margin-top:6px;color:#b9b4a8}
+.b .pts{margin-top:10px;padding-left:16px}.b .pts li{margin:5px 0;color:#c9c4b8}.b .pts li::marker{content:'› ';color:#ffb547}
+.b b{color:#ffb547;font-weight:600}
+.b code{font:12.5px 'JetBrains Mono',monospace;color:#5fd3bc}
+.b .tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.b .tech li{font:500 11.5px 'JetBrains Mono',monospace;color:#ffb547;background:rgba(255,181,71,.08);border:1px solid rgba(255,181,71,.35);border-radius:4px;padding:2px 8px}
+.b .tech li::before{content:'#';opacity:.55;margin-right:1px}
+.b .more{display:inline-block;margin-top:10px;font:12.5px 'JetBrains Mono',monospace;color:#5fd3bc;text-decoration:none}
+.b h4{font:500 11.5px 'JetBrains Mono',monospace;color:#7d848b;text-transform:uppercase;letter-spacing:.08em;margin:12px 0 6px}
+.b .tags{display:flex;flex-wrap:wrap;gap:5px}.b .tags li{font-size:12.5px;padding:1px 8px;border-radius:3px;background:#1a1e22;color:#c9c4b8}
+.b .langs li{display:flex;justify-content:space-between;font-size:14px;padding:5px 0;border-bottom:1px dashed #262b30}
+.b .lvl{font:12.5px 'JetBrains Mono',monospace;color:#5fd3bc}
+.b .award{font-size:14px;border-left:2px solid #ffb547;padding-left:12px;color:#c9c4b8}.b .award strong{color:#f2ede1;display:block}
+@media(max-width:900px){.b .page{grid-template-columns:1fr}.b .top,.b .side,.b main{grid-column:1;grid-row:auto;padding:32px 22px}.b main{border-left:0}.b .entry{grid-template-columns:1fr;gap:4px}.b .side{order:3}}
+@media print{body.b{background:#fff;color:#222;font-size:10pt}.b main{background:#fff;border-color:#ddd}.b h1,.b h3,.b .lede,.b .pts li{color:#111}
+ .b h1 .last,.b b,.b .tech li{color:#a86200}.b .entry{break-inside:avoid}.b .prompt::after{display:none}}
+</style></head>
+<body class="b"><div class="page">
+<header class="top">
+  <div class="prompt">oskar@cv:~$ whoami</div>
+  <h1><span class="first">Oskar</span> <span class="last">Gołębiowski</span></h1>
+  <p class="headline">AML · Financial Data Analysis · Risk Modelling · Process Automation</p>
+  <ul class="contact"><li>Lublin, Poland</li><li><a href="mailto:oskargo2014@gmail.com">oskargo2014@gmail.com</a></li><li><a href="https://github.com/oskargo8">github.com/oskargo8</a></li></ul>
+  <nav class="actions"><a class="on" href="#">EN</a><a href="#">PL</a><a href="#" onclick="window.print();return false">PDF</a></nav>
+</header>
+<main>
+  <section class="sec profile"><h2><span class="num">01</span> Profile</h2><p class="lede">Analyst by education and by passion: BA in Quantitative Methods (SGH), currently completing two master's degrees – Big Data at SGH and Business Analytics at UMCS. Experience across financial risk modelling (mBank), customer master data (Danone) and Accounts Payable (Publicis Re:Sources), now in Anti-Money Laundering at PwC. I combine quantitative methods with hands-on work in SQL, Python, SAS, R and Excel/VBA, and I build tools that automate repetitive work.</p></section>
+  <section class="sec"><h2><span class="num">02</span> Experience</h2><article class="entry current">
+  <div class="when">Nov 2026 – present</div>
+  <div class="what"><h3>Anti-Money Laundering (AML) <span class="badge">now</span></h3><div class="org">PwC · Financial Crime Unit · Lublin</div><ul class='pts'><li>Member of PwC's Financial Crime Unit, delivering AML/KYC services for international financial institutions.</li><li>Review and validate KYC profiles and AML alerts, analysing client data to assess money-laundering risk in line with regulatory requirements.</li><li>Document findings and escalate potentially suspicious activity according to client AML procedures.</li></ul></div>
+</article><article class="entry">
+  <div class="when">Mar 2026 – Oct 2026</div>
+  <div class="what"><h3>Junior Accounts Payable Specialist </h3><div class="org">Publicis Re:Sources · Lublin</div><ul class='pts'><li>Processed and verified supplier invoices, mostly media-related (Google, DV360, Meta, Criteo, Amazon), across PLN, EUR, USD, GBP, DKK, NOK and HUF.</li><li>Performed invoice-to-spot reconciliation using Campaign IDs and PO/DO references; investigated discrepancies, duplicates and misallocations.</li><li>Handled reallocations, reversals, rejections and credit notes, communicating in English with international stakeholders.</li><li>Built a Power Automate Desktop workflow linking Excel input with repetitive operations in Starscape, including exception handling.</li></ul><ul class="tech"><li>Excel</li><li>VBA</li><li>Power Automate Desktop</li><li>SAP</li><li>Starscape</li></ul></div>
+</article><article class="entry">
+  <div class="when">Nov 2024 – Nov 2025</div>
+  <div class="what"><h3>Master Data Specialist </h3><div class="org">Danone</div><ul class='pts'><li>Managed the full lifecycle of Customer Master Data (bank, address and sales data) and complex customer hierarchies in SAP ERP and Orsoft.</li><li>Automated data cleansing and inconsistency detection on large datasets in R, raising record quality and compliance with Danone's global standards.</li></ul><ul class="tech"><li>SAP ERP</li><li>Orsoft</li><li>SAS</li><li>R</li><li>Excel</li></ul></div>
+</article><article class="entry">
+  <div class="when">Mar 2022 – Nov 2024</div>
+  <div class="what"><h3>Junior Specialist – Financial Risk Modelling </h3><div class="org">mBank</div><ul class='pts'><li>Automated monitoring of credit scoring models: comprehensive Excel reports covering Gini, calibration and variable significance.</li><li>Verified model stability over time and correctness of score assignment, with data processing in Python and SAS.</li><li>Worked closely with IT on dedicated tools extending analytical capabilities for financial data.</li></ul><ul class="tech"><li>Python</li><li>SAS</li><li>Excel</li></ul></div>
+</article></section>
+  <section class="sec"><h2><span class="num">03</span> Projects</h2><article class="entry">
+  <div class="when">2026</div>
+  <div class="what"><h3>Deutsch 15 Minuten – business German learning app </h3><span class="kind">personal project</span><ul class="tech"><li>JavaScript</li><li>HTML / CSS</li><li>Web Speech API</li><li>localStorage</li><li>GitHub Gist API</li><li>AWS Amplify</li><li>AWS Lambda (Node.js 22)</li><li>Amazon Bedrock – Claude</li><li>CloudFormation</li><li>IAM</li><li>AWS Budgets</li><li>esbuild</li><li>Bash / AWS CLI</li></ul><ul class='pts'><li>Single-page web app for a daily 15-minute session of business German (B2–C1): 130+ phrases, 115 der/die/das nouns, 114 word-order and style sentences (weil/dass, verbs with prepositions, Konjunktiv II, Funktionsverbgefüge), cases, tenses, passive voice and reading texts with questions and quizzes.</li><li>Own spaced-repetition scheduler in <b>JavaScript</b>: per-phrase ease factor, daily review limit, intervals up to 180 days and grades capped by how much of the answer was actually typed; pronunciation through the <b>Web Speech API</b>; a log of typical mistakes that come back as exercises.</li><li>Progress saved in <b>localStorage</b> and synced between laptop and phone via a private <b>GitHub Gist</b>, merging two offline states without losing progress; JSON backup and restore.</li><li>Open answers to reading texts are checked by <b>Claude in Amazon Bedrock</b> through an <b>AWS Lambda</b> function (Function URL, structured JSON output, fallback model), deployed with a one-command <b>Bash / AWS CLI</b> script that creates the <b>IAM</b> role and a cost alert; hosted on <b>AWS Amplify</b>, about 1–2 cents per check.</li></ul></div>
+</article><article class="entry">
+  <div class="when">2026 – 2027</div>
+  <div class="what"><h3>La Liga 2026/27 match prediction </h3><span class="kind">Master's thesis, UMCS</span><ul class="tech"><li>Python</li><li>pandas</li><li>NumPy</li><li>SciPy</li><li>scikit-learn</li><li>LightGBM</li><li>matplotlib</li><li>pytest</li><li>GitHub Actions</li></ul><ul class='pts'><li>Data pipeline in <b>Python / pandas</b> merging match results, shot statistics and squad market values into leak-free pre-match features.</li><li>Compared Elo and a Dixon–Coles model (maximum likelihood in <b>SciPy</b>) with logistic regression (<b>scikit-learn</b>) and gradient boosting (<b>LightGBM</b>); walk-forward validation, RPS, log-loss, Brier score and calibration.</li><li>Monte Carlo simulation of the final league table in <b>NumPy</b>; charts in <b>matplotlib</b>.</li><li>Automated with <b>GitHub Actions</b> (forecast update twice a week, tests in <b>pytest</b>); forecasts are committed before the matches, so the evaluation is fully ex ante.</li></ul></div>
+</article><article class="entry">
+  <div class="when">2025</div>
+  <div class="what"><h3>Unsupervised anomaly detection with an autoencoder </h3><span class="kind">Big Data, SGH</span><ul class="tech"><li>Python</li><li>PySpark</li><li>TensorFlow / Keras</li><li>NumPy</li><li>pandas</li><li>matplotlib</li><li>seaborn</li><li>Databricks</li></ul><ul class='pts'><li><b>Keras</b> autoencoder trained on normal records; the anomaly score is the reconstruction error (MSE). Tuned the architecture (latent size, dropout only in the encoder, epochs).</li><li>Distributed scoring on Spark workers with <b>PySpark</b> <code>mapInPandas</code>; the model is shipped as a list of weights, avoiding Keras serialisation overhead.</li><li>Robust threshold median + K·MAD: raising K from 3 to 30 lifted precision from 4.8% to 99.85% at 94.8% recall, cutting false positives from ~41,000 to 3.</li></ul><a class="more" href="https://github.com/oskargo8/projekt_Autoenkoder">code on GitHub →</a></div>
+</article><article class="entry">
+  <div class="when">2023</div>
+  <div class="what"><h3>Optimizing online sports retail revenue </h3><span class="kind">SQL case study</span><ul class="tech"><li>SQL</li><li>PostgreSQL</li><li>Jupyter</li></ul><ul class='pts'><li>Product analyst case on 3,000+ products of an online sports retailer, joining product, pricing, review and traffic tables in <b>PostgreSQL</b>.</li><li>Data-quality checks, price bands with <code>CASE</code>, revenue and discount analysis by brand, correlation between reviews and revenue, and trends over time.</li><li>Recommendations on pricing and discount policy to increase revenue.</li></ul><a class="more" href="https://github.com/oskargo8/online_sports_retail">code on GitHub →</a></div>
+</article></section>
+  <section class="sec"><h2><span class="num">04</span> Education</h2><article class="entry current">
+  <div class="when">in progress</div>
+  <div class="what"><h3>MSc, Big Data </h3><div class="org">SGH Warsaw School of Economics</div></div>
+</article><article class="entry current">
+  <div class="when">in progress · defence 2027</div>
+  <div class="what"><h3>MA, Business Analytics </h3><div class="org">Maria Curie-Skłodowska University (UMCS), Lublin</div><p class="note">Thesis: machine-learning models for predicting football results – La Liga 2026/27.</p></div>
+</article><article class="entry">
+  <div class="when">2022</div>
+  <div class="what"><h3>BA, Quantitative Methods in Economics &amp; Information Systems </h3><div class="org">SGH Warsaw School of Economics</div></div>
+</article></section>
+</main>
+<aside class="side">
+  <section class="sec"><h2><span class="num">05</span> Skills</h2><div class="skgroup"><h4>Data &amp; programming</h4><ul class="tags"><li>SQL</li><li>Python</li><li>pandas</li><li>PySpark</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>SAS</li><li>R</li><li>JavaScript</li><li>Databricks</li></ul></div><div class="skgroup"><h4>Excel &amp; automation</h4><ul class="tags"><li>Excel (advanced)</li><li>VBA / macros</li><li>Power Automate Desktop</li><li>RPA</li></ul></div><div class="skgroup"><h4>Systems &amp; cloud</h4><ul class="tags"><li>SAP ERP</li><li>Starscape</li><li>Orsoft</li><li>AWS Lambda · Bedrock · Amplify</li><li>Git / GitHub Actions</li></ul></div><div class="skgroup"><h4>Domain</h4><ul class="tags"><li>AML / KYC</li><li>Credit risk models</li><li>Model monitoring</li><li>Master data</li><li>Accounts Payable</li><li>Anomaly detection</li></ul></div></section>
+  <section class="sec"><h2><span class="num">06</span> Languages</h2><ul class="langs"><li><span>Polish</span><span class='lvl'>native</span></li><li><span>Polish Sign Language</span><span class='lvl'>native</span></li><li><span>English</span><span class='lvl'>C1</span></li><li><span>German</span><span class='lvl'>B2</span></li><li><span>Spanish</span><span class='lvl'>A1</span></li></ul></section>
+  <section class="sec"><h2><span class="num">07</span> Award</h2><p class="award"><strong>Minister of Education Award</strong> 2025 · for educational achievements</p></section>
+</aside>
+</div>
+<div class="preview-tag">Preview B · Ledger</div>
+</body></html>
