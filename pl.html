@@ -5,230 +5,295 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Oskar Gołębiowski – CV</title>
   <meta name="description" content="Oskar Gołębiowski – AML, analiza danych finansowych, modelowanie ryzyka, automatyzacja procesów. Lublin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <div class="page">
 
-  <header class="hero">
-    <div>
-      <h1>Oskar Gołębiowski</h1>
-      <p class="headline">AML · Analiza danych finansowych · Modelowanie ryzyka · Automatyzacja procesów</p>
-      <div class="contact">
-        <span>📍 Lublin</span>
-        <a href="mailto:oskargo2014@gmail.com">✉ oskargo2014@gmail.com</a>
-        <a href="https://github.com/oskargo8">⌂ github.com/oskargo8</a>
-      </div>
-    </div>
-    <nav class="lang-switch" aria-label="Język">
-      <a href="index.html" lang="en">EN</a>
-      <a href="pl.html" class="active" lang="pl">PL</a>
-      <button class="btn print-btn" onclick="window.print()">PDF</button>
+  <!-- ===== HEADER (left column) ===== -->
+  <header class="top">
+    <div class="prompt">oskar@cv:~$ whoami</div>
+    <h1><span class="first">Oskar</span> <span class="last">Gołębiowski</span></h1>
+    <p class="headline">AML · Analiza danych finansowych · Modelowanie ryzyka · Automatyzacja procesów</p>
+    <ul class="contact">
+      <li>Lublin</li>
+      <li><a href="mailto:oskargo2014@gmail.com">oskargo2014@gmail.com</a></li>
+      <li><a href="https://github.com/oskargo8">github.com/oskargo8</a></li>
+    </ul>
+    <nav class="actions">
+      <a href="index.html">EN</a>
+      <a href="pl.html" class="on">PL</a>
+      <a href="#" onclick="window.print();return false">PDF</a>
     </nav>
   </header>
 
-  <div class="grid">
-    <main>
-      <section>
-        <h2>Profil zawodowy</h2>
-        <p class="summary">
-          Analityk z wykształcenia i zamiłowania: licencjat z Metod Ilościowych w Ekonomii i Systemów Informacyjnych (SGH),
-          obecnie kończę dwa kierunki magisterskie – Big Data w SGH i Analitykę Gospodarczą na UMCS. Doświadczenie w modelowaniu ryzyka finansowego (mBank), zarządzaniu danymi podstawowymi klientów (Danone)
-          i obsłudze zobowiązań (Accounts Payable, Publicis Re:Sources), obecnie w dziale przeciwdziałania praniu
-          pieniędzy (AML) w PwC. Łączę metody ilościowe z praktyczną pracą na danych w SQL, Pythonie, SAS, R
-          i Excelu/VBA, buduję narzędzia automatyzujące powtarzalną pracę. Laureat Nagrody Ministra Edukacji (2025).
-        </p>
-      </section>
+  <!-- ===== MAIN CONTENT (right column) ===== -->
+  <main>
+    <section class="sec">
+      <h2><span class="num">01</span> profil</h2>
+      <p class="lede">Analityk z wykształcenia i zamiłowania: licencjat z Metod Ilościowych w Ekonomii i Systemów Informacyjnych (SGH), obecnie kończę dwa kierunki magisterskie – Big Data w SGH i Analitykę Gospodarczą na UMCS. Doświadczenie w modelowaniu ryzyka finansowego (mBank), zarządzaniu danymi podstawowymi klientów (Danone) i rozliczeniach z dostawcami (Publicis Re:Sources), obecnie w dziale przeciwdziałania praniu pieniędzy (AML) w PwC. Łączę metody ilościowe z praktyczną pracą w SQL, Pythonie, SAS, R i Excelu/VBA, buduję narzędzia automatyzujące powtarzalną pracę. Laureat Nagrody Ministra Edukacji (2025).</p>
+    </section>
 
-      <section>
-        <h2>Doświadczenie zawodowe</h2>
-        <ol class="timeline">
-          <li class="current">
-            <div class="role-head">
-              <h3>Dział AML (Anti-Money Laundering) <span class="badge">OBECNIE</span></h3>
-              <span class="dates">11.2026 – obecnie</span>
-            </div>
+    <section class="sec">
+      <h2><span class="num">02</span> doświadczenie</h2>
+        <article class="entry current">
+          <div class="when">11.2026 – obecnie</div>
+          <div class="what">
+            <h3>Dział AML (Anti-Money Laundering) <span class="badge">teraz</span></h3>
             <div class="org">PwC · Financial Crime Unit · Lublin</div>
-            <ul>
+            <ul class="pts">
               <li>Praca w Financial Crime Unit PwC, świadczącym usługi AML/KYC dla międzynarodowych instytucji finansowych.</li>
               <li>Weryfikacja i walidacja profili KYC oraz alertów AML, analiza danych klientów pod kątem ryzyka prania pieniędzy zgodnie z wymogami regulacyjnymi.</li>
               <li>Dokumentowanie ustaleń i eskalowanie potencjalnie podejrzanych aktywności zgodnie z procedurami AML klienta.</li>
             </ul>
-          </li>
-
-          <li>
-            <div class="role-head">
-              <h3>Młodszy specjalista ds. rozliczeń z dostawcami (Junior Accounts Payable Specialist)</h3>
-              <span class="dates">03.2026 – 10.2026</span>
-            </div>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">03.2026 – 10.2026</div>
+          <div class="what">
+            <h3>Młodszy specjalista ds. rozliczeń z dostawcami (Junior AP Specialist)</h3>
             <div class="org">Publicis Re:Sources · Lublin</div>
-            <ul>
+            <ul class="pts">
               <li>Weryfikacja i księgowanie faktur dostawców, głównie mediowych (Google, DV360, Meta, Criteo, Amazon), w walutach PLN, EUR, USD, GBP, DKK, NOK i HUF.</li>
               <li>Uzgadnianie faktur z danymi kampanii i spotów (Campaign ID, PO/DO), wyjaśnianie rozbieżności, duplikatów i błędnych alokacji.</li>
               <li>Realokacje, storna, odrzucenia i noty kredytowe; komunikacja po angielsku z interesariuszami z różnych krajów.</li>
-              <li>Zbudowanie przepływu w Power Automate Desktop łączącego dane z Excela z powtarzalnymi operacjami w systemie Starscape, wraz z obsługą wyjątków.</li>
+              <li>Przepływ w Power Automate Desktop łączący dane z Excela z powtarzalnymi operacjami w systemie Starscape, wraz z obsługą wyjątków.</li>
             </ul>
-          </li>
-
-          <li>
-            <div class="role-head">
-              <h3>Specjalista – Master Data</h3>
-              <span class="dates">11.2024 – 11.2025</span>
-            </div>
+            <ul class="tech">
+              <li>Excel</li>
+              <li>VBA</li>
+              <li>Power Automate Desktop</li>
+              <li>SAP</li>
+              <li>Starscape</li>
+            </ul>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">11.2024 – 11.2025</div>
+          <div class="what">
+            <h3>Specjalista – Master Data</h3>
             <div class="org">Danone</div>
-            <ul>
-              <li>Zarządzanie pełnym cyklem życia danych podstawowych klientów (dane bankowe, adresowe, sprzedażowe) i złożonymi hierarchiami klientów w SAP ERP i Orsoft, z wykorzystaniem SAS, Excela i RStudio.</li>
-              <li>Automatyzacja czyszczenia danych i wykrywania niespójności w dużych zbiorach w R, co podniosło jakość rekordów i ich zgodność z globalnymi standardami Danone.</li>
+            <ul class="pts">
+              <li>Zarządzanie pełnym cyklem życia danych podstawowych klientów (dane bankowe, adresowe, sprzedażowe) i złożonymi hierarchiami klientów w SAP ERP i Orsoft.</li>
+              <li>Automatyzacja czyszczenia danych i wykrywania niespójności w dużych zbiorach w R, co podniosło jakość rekordów i zgodność z globalnymi standardami Danone.</li>
             </ul>
-          </li>
-
-          <li>
-            <div class="role-head">
-              <h3>Młodszy specjalista – zespół modelowania ryzyka finansowego</h3>
-              <span class="dates">03.2022 – 11.2024</span>
-            </div>
+            <ul class="tech">
+              <li>SAP ERP</li>
+              <li>Orsoft</li>
+              <li>SAS</li>
+              <li>R</li>
+              <li>Excel</li>
+            </ul>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">03.2022 – 11.2024</div>
+          <div class="what">
+            <h3>Młodszy specjalista – zespół modelowania ryzyka finansowego</h3>
             <div class="org">mBank</div>
-            <ul>
-              <li>Automatyzacja monitorowania modeli scoringowych: kompleksowe raporty w Excelu obejmujące współczynnik Giniego, kalibrację i istotność zmiennych.</li>
+            <ul class="pts">
+              <li>Automatyzacja monitorowania modeli scoringowych: raporty w Excelu obejmujące współczynnik Giniego, kalibrację i istotność zmiennych.</li>
               <li>Weryfikacja stabilności modeli w czasie i poprawności przypisania punktacji, przetwarzanie danych w Pythonie i SAS.</li>
               <li>Współpraca z działem IT przy narzędziach rozszerzających możliwości analityczne w obszarze danych finansowych.</li>
             </ul>
-          </li>
-        </ol>
-      </section>
+            <ul class="tech">
+              <li>Python</li>
+              <li>SAS</li>
+              <li>Excel</li>
+            </ul>
+          </div>
+        </article>
+    </section>
 
-      <section>
-        <h2>Edukacja</h2>
-        <ol class="timeline">
-          <li class="current">
-            <div class="role-head">
-              <h3>Studia magisterskie, Analiza danych – Big Data</h3>
-              <span class="dates">w trakcie</span>
-            </div>
+    <section class="sec">
+      <h2><span class="num">03</span> projekty</h2>
+        <article class="entry">
+          <div class="when">2026</div>
+          <div class="what">
+            <h3>Deutsch 15 Minuten – aplikacja do nauki niemieckiego biznesowego</h3>
+            <span class="kind">projekt własny</span>
+            <ul class="tech">
+              <li>JavaScript</li>
+              <li>HTML / CSS</li>
+              <li>Web Speech API</li>
+              <li>localStorage</li>
+              <li>GitHub Gist API</li>
+              <li>AWS Amplify</li>
+              <li>AWS Lambda (Node.js 22)</li>
+              <li>Amazon Bedrock – Claude</li>
+              <li>CloudFormation</li>
+              <li>IAM</li>
+              <li>AWS Budgets</li>
+              <li>esbuild</li>
+              <li>Bash / AWS CLI</li>
+            </ul>
+            <ul class="pts">
+              <li>Aplikacja webowa (single-page) do codziennej, 15-minutowej nauki niemieckiego biznesowego (B2–C1): 130+ fraz, 115 rzeczowników der/die/das, 114 zdań na szyk i styl (weil/dass, czasowniki z przyimkami, Konjunktiv II, Funktionsverbgefüge), przypadki, czasy, strona bierna oraz teksty do czytania z pytaniami i quizem.</li>
+              <li>Własny algorytm powtórek (spaced repetition) w <b>JavaScript</b>: współczynnik łatwości dla każdej frazy, dzienny limit powtórek, interwały do 180 dni, ocena ograniczona tym, ile odpowiedzi faktycznie wpisano; wymowa przez <b>Web Speech API</b>; dziennik typowych błędów, które wracają jako ćwiczenia.</li>
+              <li>Postęp zapisywany w <b>localStorage</b> i synchronizowany między komputerem a telefonem przez prywatny <b>GitHub Gist</b>, ze scalaniem dwóch stanów offline bez utraty postępu; kopia zapasowa JSON.</li>
+              <li>Odpowiedzi do tekstów sprawdza <b>Claude w Amazon Bedrock</b> przez funkcję <b>AWS Lambda</b> (Function URL, odpowiedź w ustalonym schemacie JSON, model zapasowy), wdrażaną jednym poleceniem (<b>Bash / AWS CLI</b>), które tworzy rolę <b>IAM</b> i alert kosztów; hosting na <b>AWS Amplify</b>, ok. 1–2 centy za sprawdzenie.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">2026 – 2027</div>
+          <div class="what">
+            <h3>Predykcja wyników La Liga 2026/27</h3>
+            <span class="kind">praca magisterska, UMCS</span>
+            <ul class="tech">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>NumPy</li>
+              <li>SciPy</li>
+              <li>scikit-learn</li>
+              <li>LightGBM</li>
+              <li>matplotlib</li>
+              <li>pytest</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <ul class="pts">
+              <li>Pipeline danych w <b>Pythonie / pandas</b> łączący wyniki meczów, statystyki strzałów i wartości rynkowe kadr w cechy przedmeczowe bez wycieku informacji.</li>
+              <li>Porównanie Elo i modelu Dixona–Colesa (największa wiarygodność w <b>SciPy</b>) z regresją logistyczną (<b>scikit-learn</b>) i gradient boostingiem (<b>LightGBM</b>); walidacja walk-forward, RPS, log-loss, Brier i kalibracja.</li>
+              <li>Symulacja Monte Carlo tabeli końcowej w <b>NumPy</b>; wykresy w <b>matplotlib</b>.</li>
+              <li>Automatyzacja w <b>GitHub Actions</b> (aktualizacja prognoz dwa razy w tygodniu, testy w <b>pytest</b>); prognozy commitowane przed meczami, więc ocena jest w pełni ex ante.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">2025</div>
+          <div class="what">
+            <h3>Nienadzorowane wykrywanie anomalii autoenkoderem</h3>
+            <span class="kind">Big Data, SGH</span>
+            <ul class="tech">
+              <li>Python</li>
+              <li>PySpark</li>
+              <li>TensorFlow / Keras</li>
+              <li>NumPy</li>
+              <li>pandas</li>
+              <li>matplotlib</li>
+              <li>seaborn</li>
+              <li>Databricks</li>
+            </ul>
+            <ul class="pts">
+              <li>Autoenkoder w <b>Keras</b> uczony na danych normalnych; miarą anomalii jest błąd rekonstrukcji (MSE). Strojenie architektury (wymiar latentny, dropout tylko w enkoderze, liczba epok).</li>
+              <li>Rozproszony scoring na workerach Sparka przez <b>PySpark</b> <code>mapInPandas</code>; model przesyłany jako lista wag, bez narzutu serializacji obiektów Keras.</li>
+              <li>Odporny próg mediana + K·MAD: zwiększenie K z 3 do 30 podniosło precyzję z 4,8% do 99,85% przy czułości 94,8%, a liczbę fałszywych alarmów z ok. 41 000 do 3.</li>
+            </ul>
+            <a class="more" href="https://github.com/oskargo8/projekt_Autoenkoder">kod na GitHubie →</a>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">2023</div>
+          <div class="what">
+            <h3>Optymalizacja przychodów sklepu sportowego online</h3>
+            <span class="kind">case study SQL</span>
+            <ul class="tech">
+              <li>SQL</li>
+              <li>PostgreSQL</li>
+              <li>Jupyter</li>
+            </ul>
+            <ul class="pts">
+              <li>Analiza ponad 3000 produktów sklepu sportowego online: łączenie tabel produktów, cen, recenzji i ruchu w <b>PostgreSQL</b>.</li>
+              <li>Kontrola jakości danych, przedziały cenowe przez <code>CASE</code>, przychody i rabaty według marek, korelacja recenzji z przychodem, trendy w czasie.</li>
+              <li>Rekomendacje dotyczące polityki cen i rabatów zwiększające przychód.</li>
+            </ul>
+            <a class="more" href="https://github.com/oskargo8/online_sports_retail">kod na GitHubie →</a>
+          </div>
+        </article>
+    </section>
+
+    <section class="sec">
+      <h2><span class="num">04</span> edukacja</h2>
+        <article class="entry current">
+          <div class="when">w trakcie</div>
+          <div class="what">
+            <h3>Studia magisterskie, Analiza danych – Big Data</h3>
             <div class="org">Szkoła Główna Handlowa w Warszawie</div>
-          </li>
-          <li class="current">
-            <div class="role-head">
-              <h3>Studia magisterskie, Analityka Gospodarcza</h3>
-              <span class="dates">w trakcie · obrona 2027</span>
-            </div>
-            <div class="org">Uniwersytet Marii Curie-Skłodowskiej · Lublin</div>
-            <p style="margin:4px 0 0">Praca magisterska: modele uczenia maszynowego w predykcji wyników sportowych – La Liga 2026/27.</p>
-          </li>
-          <li>
-            <div class="role-head">
-              <h3>Licencjat, Metody Ilościowe w Ekonomii i Systemy Informacyjne</h3>
-              <span class="dates">2022</span>
-            </div>
+          </div>
+        </article>
+        <article class="entry current">
+          <div class="when">w trakcie · obrona 2027</div>
+          <div class="what">
+            <h3>Studia magisterskie, Analityka Gospodarcza</h3>
+            <div class="org">Uniwersytet Marii Curie-Skłodowskiej, Lublin</div>
+            <p class="note">Praca magisterska: modele uczenia maszynowego w predykcji wyników sportowych – La Liga 2026/27.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">2022</div>
+          <div class="what">
+            <h3>Licencjat, Metody Ilościowe w Ekonomii i Systemy Informacyjne</h3>
             <div class="org">Szkoła Główna Handlowa w Warszawie</div>
-          </li>
-        </ol>
-      </section>
-
-      <section>
-        <h2>Projekty</h2>
-        <article class="project">
-          <div class="role-head">
-            <h3>Deutsch 15 Minuten – aplikacja do nauki niemieckiego biznesowego · <span class="kind">projekt własny</span></h3>
-            <span class="dates">2026</span>
           </div>
-          <ul class="tech" aria-label="Technologie">
-            <li>JavaScript</li><li>HTML / CSS</li><li>Web Speech API</li><li>localStorage</li><li>GitHub Gist API</li><li>AWS Amplify</li><li>AWS Lambda (Node.js 22)</li><li>Amazon Bedrock – Claude</li><li>CloudFormation</li><li>IAM</li><li>AWS Budgets</li><li>esbuild</li><li>Bash / AWS CLI</li>
-          </ul>
-          <ul>
-            <li>Aplikacja webowa (single-page) do codziennej, 15-minutowej nauki niemieckiego biznesowego (B2–C1): 130+ fraz, 115 rzeczowników der/die/das, 114 zdań na szyk i styl (weil/dass, czasowniki z przyimkami, Konjunktiv II, Funktionsverbgefüge), przypadki, czasy, strona bierna oraz teksty do czytania z pytaniami i quizem.</li>
-            <li>Własny algorytm powtórek (spaced repetition) w <b>JavaScript</b>: współczynnik łatwości dla każdej frazy, dzienny limit powtórek, interwały do 180 dni, ocena ograniczona tym, ile odpowiedzi faktycznie wpisano; wymowa przez <b>Web Speech API</b>; dziennik typowych błędów, które wracają jako ćwiczenia.</li>
-            <li>Postęp zapisywany w <b>localStorage</b> i synchronizowany między komputerem a telefonem przez prywatny <b>GitHub Gist</b>, ze scalaniem dwóch stanów offline bez utraty postępu; kopia zapasowa JSON.</li>
-            <li>Odpowiedzi do tekstów sprawdza <b>Claude w Amazon Bedrock</b> przez funkcję <b>AWS Lambda</b> (Function URL, odpowiedź w ustalonym schemacie JSON, model zapasowy), wdrażaną jednym poleceniem (<b>Bash / AWS CLI</b>), które tworzy rolę <b>IAM</b> i alert kosztów; hosting na <b>AWS Amplify</b>, ok. 1–2 centy za sprawdzenie.</li>
-          </ul>
         </article>
-        <article class="project">
-          <div class="role-head">
-            <h3>Predykcja wyników La Liga 2026/27 · <span class="kind">praca magisterska, UMCS</span></h3>
-            <span class="dates">2026 – 2027</span>
-          </div>
-          <ul class="tech" aria-label="Technologie">
-            <li>Python</li><li>pandas</li><li>NumPy</li><li>SciPy</li><li>scikit-learn</li><li>LightGBM</li><li>matplotlib</li><li>pytest</li><li>GitHub Actions</li>
-          </ul>
-          <ul>
-            <li>Pipeline danych w <b>Pythonie / pandas</b> łączący wyniki meczów, statystyki strzałów i wartości rynkowe kadr w cechy przedmeczowe bez wycieku informacji.</li>
-            <li>Porównanie Elo i modelu Dixona–Colesa (największa wiarygodność w <b>SciPy</b>) z regresją logistyczną (<b>scikit-learn</b>) i gradient boostingiem (<b>LightGBM</b>); walidacja walk-forward, RPS, log-loss, Brier i kalibracja.</li>
-            <li>Symulacja Monte Carlo tabeli końcowej w <b>NumPy</b>; wykresy w <b>matplotlib</b>.</li>
-            <li>Automatyzacja w <b>GitHub Actions</b> (aktualizacja prognoz dwa razy w tygodniu, testy w <b>pytest</b>); prognozy commitowane przed meczami, więc ocena jest w pełni ex ante.</li>
-          </ul>
-        </article>
-        <article class="project">
-          <div class="role-head">
-            <h3>Nienadzorowane wykrywanie anomalii autoenkoderem · <span class="kind">Big Data, SGH</span></h3>
-            <span class="dates">2025</span>
-          </div>
-          <ul class="tech" aria-label="Technologie">
-            <li>Python</li><li>PySpark</li><li>TensorFlow / Keras</li><li>NumPy</li><li>pandas</li><li>matplotlib</li><li>seaborn</li><li>Databricks</li>
-          </ul>
-          <ul>
-            <li>Autoenkoder w <b>Keras</b> uczony na danych normalnych; miarą anomalii jest błąd rekonstrukcji (MSE). Strojenie architektury (wymiar latentny, dropout tylko w enkoderze, liczba epok).</li>
-            <li>Rozproszony scoring na workerach Sparka przez <b>PySpark</b> <code>mapInPandas</code>; model przesyłany jako lista wag, bez narzutu serializacji obiektów Keras.</li>
-            <li>Odporny próg mediana + K·MAD: zwiększenie K z 3 do 30 podniosło precyzję z 4,8% do 99,85% przy czułości 94,8%, a liczbę fałszywych alarmów z ok. 41 000 do 3.</li>
-          </ul>
-          <a class="more" href="https://github.com/oskargo8/projekt_Autoenkoder">Kod na GitHubie →</a>
-        </article>
-        <article class="project">
-          <div class="role-head">
-            <h3>Optymalizacja przychodów sklepu sportowego online · <span class="kind">case study SQL</span></h3>
-            <span class="dates">2023</span>
-          </div>
-          <ul class="tech" aria-label="Technologie">
-            <li>SQL</li><li>PostgreSQL</li><li>Jupyter</li>
-          </ul>
-          <ul>
-            <li>Analiza ponad 3000 produktów sklepu sportowego online: łączenie tabel produktów, cen, recenzji i ruchu w <b>PostgreSQL</b>.</li>
-            <li>Kontrola jakości danych, przedziały cenowe przez <code>CASE</code>, przychody i rabaty według marek, korelacja recenzji z przychodem, trendy w czasie.</li>
-            <li>Rekomendacje dotyczące polityki cen i rabatów zwiększające przychód.</li>
-          </ul>
-          <a class="more" href="https://github.com/oskargo8/online_sports_retail">Kod na GitHubie →</a>
-        </article>
-      </section>
-    </main>
+    </section>
+  </main>
 
-    <aside>
-      <section>
-        <h2>Umiejętności</h2>
-        <h4>Dane i programowanie</h4>
-        <ul class="tags">
-          <li>SQL (zaawansowany)</li><li>Python</li><li>pandas</li><li>PySpark</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>SAS</li><li>R / RStudio</li><li>JavaScript</li><li>Databricks</li>
-        </ul>
-        <h4>Excel i automatyzacja</h4>
-        <ul class="tags">
-          <li>Excel (zaawansowany)</li><li>VBA / makra</li><li>Power Automate Desktop</li><li>RPA</li>
-        </ul>
-        <h4>Systemy</h4>
-        <ul class="tags">
-          <li>SAP ERP</li><li>Starscape</li><li>Orsoft</li><li>AWS (Lambda, Bedrock, Amplify)</li><li>Git / GitHub Actions</li>
-        </ul>
-        <h4>Obszary</h4>
-        <ul class="tags">
-          <li>AML</li><li>Modele ryzyka kredytowego</li><li>Monitoring modeli</li><li>Master Data Management</li><li>Accounts Payable</li><li>Uzgodnienia</li><li>Wykrywanie anomalii</li>
-        </ul>
-      </section>
+  <!-- ===== SIDEBAR (left column, below header) ===== -->
+  <aside class="side">
+    <section class="sec">
+      <h2><span class="num">05</span> umiejętności</h2>
+      <h4>Dane i programowanie</h4>
+      <ul class="tags">
+        <li>SQL</li>
+        <li>Python</li>
+        <li>pandas</li>
+        <li>PySpark</li>
+        <li>TensorFlow / Keras</li>
+        <li>scikit-learn</li>
+        <li>SAS</li>
+        <li>R</li>
+        <li>JavaScript</li>
+        <li>Databricks</li>
+      </ul>
+      <h4>Excel i automatyzacja</h4>
+      <ul class="tags">
+        <li>Excel (zaawansowany)</li>
+        <li>VBA / makra</li>
+        <li>Power Automate Desktop</li>
+        <li>RPA</li>
+      </ul>
+      <h4>Systemy i chmura</h4>
+      <ul class="tags">
+        <li>SAP ERP</li>
+        <li>Starscape</li>
+        <li>Orsoft</li>
+        <li>AWS Lambda · Bedrock · Amplify</li>
+        <li>Git / GitHub Actions</li>
+      </ul>
+      <h4>Obszary</h4>
+      <ul class="tags">
+        <li>AML / KYC</li>
+        <li>Modele ryzyka kredytowego</li>
+        <li>Monitoring modeli</li>
+        <li>Master data</li>
+        <li>Accounts Payable</li>
+        <li>Wykrywanie anomalii</li>
+      </ul>
+    </section>
 
-      <section>
-        <h2>Języki</h2>
-        <ul class="plain">
-          <li>Polski <span class="lvl">ojczysty</span></li>
-          <li>Polski język migowy <span class="lvl">ojczysty</span></li>
-          <li>Angielski <span class="lvl">C1</span></li>
-          <li>Niemiecki <span class="lvl">B2</span></li>
-          <li>Hiszpański <span class="lvl">A1</span></li>
-        </ul>
-      </section>
+    <section class="sec">
+      <h2><span class="num">06</span> języki</h2>
+      <ul class="langs">
+        <li><span>Polski</span><span class="lvl">ojczysty</span></li>
+        <li><span>Polski język migowy</span><span class="lvl">ojczysty</span></li>
+        <li><span>Angielski</span><span class="lvl">C1</span></li>
+        <li><span>Niemiecki</span><span class="lvl">B2</span></li>
+        <li><span>Hiszpański</span><span class="lvl">A1</span></li>
+      </ul>
+    </section>
 
-      <section>
-        <h2>Wyróżnienie</h2>
-        <div class="award">🏅 <strong>Nagroda Ministra Edukacji</strong> (2025) za osiągnięcia edukacyjne.</div>
-      </section>
-    </aside>
-  </div>
+    <section class="sec">
+      <h2><span class="num">07</span> wyróżnienie</h2>
+      <p class="award"><strong>Nagroda Ministra Edukacji</strong>2025 · za osiągnięcia edukacyjne</p>
+    </section>
+
+    <p class="updated">Aktualizacja: grudzień 2026</p>
+  </aside>
+
 </div>
-<footer>Aktualizacja: grudzień 2026</footer>
 </body>
 </html>
