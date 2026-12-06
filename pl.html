@@ -68,7 +68,6 @@
               <li>Realokacje, storna, odrzucenia i noty kredytowe; komunikacja po angielsku z interesariuszami z różnych krajów.</li>
               <li>Zbudowanie przepływu w Power Automate Desktop łączącego dane z Excela z powtarzalnymi operacjami w systemie Starscape, wraz z obsługą wyjątków.</li>
             </ul>
-            <a class="more" href="publicis-resources.html">Pełny zakres pracy (EN) →</a>
           </li>
 
           <li>
@@ -121,26 +120,63 @@
 
       <section>
         <h2>Projekty</h2>
-        <div class="project">
-          <h3>Predykcja wyników La Liga 2026/27 <span class="dates">· 2026–2027</span></h3>
-          <p>Projekt magisterski: powtarzalny pipeline porównujący Elo, Dixon–Coles, regresję logistyczną i LightGBM w prognozie 1X2 i liczby goli, z symulacją Monte Carlo sezonu, walidacją walk-forward i oceną prognoz na żywo (ex ante).</p>
-          <div class="stack">Python · scikit-learn · LightGBM · SHAP · GitHub Actions</div>
-        </div>
-        <div class="project">
-          <h3>Autoenkoder do wykrywania anomalii <span class="dates">· 2024</span></h3>
-          <p>Model uczony odtwarzać typowe rekordy; przypadki nietypowe wykrywane na podstawie błędu rekonstrukcji – oddzielenie przypadków normalnych od podejrzanych bez etykiet.</p>
-          <div class="stack">Python · PySpark · Databricks</div>
-        </div>
-        <div class="project">
-          <h3>Analiza polskich ultramaratonów <span class="dates">· 2023</span></h3>
-          <p>Demografia uczestników, trendy rynkowe i wskaźniki wydajności; raport końcowy z rekomendacjami dla organizatorów.</p>
-          <div class="stack">Python · statystyka · wizualizacja danych</div>
-        </div>
-        <div class="project">
-          <h3>Prognoza przychodów sklepu sportowego online <span class="dates">· 2023</span></h3>
-          <p>Prognozowanie przychodów na podstawie danych historycznych i trendów rynkowych, modele predykcyjne i raporty wspierające decyzje.</p>
-          <div class="stack">Python · SQL</div>
-        </div>
+        <article class="project">
+          <div class="role-head">
+            <h3>Predykcja wyników La Liga 2026/27 · <span class="kind">praca magisterska</span></h3>
+            <span class="dates">2026 – 2027</span>
+          </div>
+          <ul class="tech" aria-label="Technologie">
+            <li>Python</li><li>pandas</li><li>NumPy</li><li>SciPy</li><li>scikit-learn</li><li>LightGBM</li><li>matplotlib</li><li>pytest</li><li>GitHub Actions</li>
+          </ul>
+          <ul>
+            <li>Pipeline danych w <b>Pythonie / pandas</b> łączący wyniki meczów, statystyki strzałów i wartości rynkowe kadr w cechy przedmeczowe bez wycieku informacji.</li>
+            <li>Porównanie Elo i modelu Dixona–Colesa (największa wiarygodność w <b>SciPy</b>) z regresją logistyczną (<b>scikit-learn</b>) i gradient boostingiem (<b>LightGBM</b>); walidacja walk-forward, RPS, log-loss, Brier i kalibracja.</li>
+            <li>Symulacja Monte Carlo tabeli końcowej w <b>NumPy</b>; wykresy w <b>matplotlib</b>.</li>
+            <li>Automatyzacja w <b>GitHub Actions</b> (aktualizacja prognoz dwa razy w tygodniu, testy w <b>pytest</b>); prognozy commitowane przed meczami, więc ocena jest w pełni ex ante.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>Autoenkoder do wykrywania anomalii</h3>
+            <span class="dates">2024</span>
+          </div>
+          <ul class="tech" aria-label="Technologie">
+            <li>Python</li><li>PySpark</li><li>Databricks</li><li>Autoenkoder</li><li>Uczenie nienadzorowane</li>
+          </ul>
+          <ul>
+            <li>Przetwarzanie dużych zbiorów danych w <b>PySpark</b> na platformie <b>Databricks</b>.</li>
+            <li>Sieć neuronowa typu <b>autoenkoder</b> w <b>Pythonie</b> uczona odtwarzać typowe rekordy; anomalie wykrywane po wysokim błędzie rekonstrukcji.</li>
+            <li>Oddzielenie przypadków normalnych od podejrzanych bez etykiet – podejście stosowane w wykrywaniu nadużyć i AML.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>Analiza polskich ultramaratonów</h3>
+            <span class="dates">2023</span>
+          </div>
+          <ul class="tech" aria-label="Technologie">
+            <li>Python</li><li>Analiza statystyczna</li><li>Wizualizacja danych</li><li>Raportowanie</li>
+          </ul>
+          <ul>
+            <li>Ekstrakcja i czyszczenie surowych wyników biegów w <b>Pythonie</b>.</li>
+            <li>Analiza statystyczna demografii uczestników, trendów rynkowych i wskaźników wydajności, przedstawiona na wizualizacjach.</li>
+            <li>Raport końcowy z kluczowymi wnioskami i rekomendacjami dla organizatorów.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>Prognoza przychodów sklepu sportowego online</h3>
+            <span class="dates">2023</span>
+          </div>
+          <ul class="tech" aria-label="Technologie">
+            <li>Python</li><li>SQL</li><li>Modelowanie predykcyjne</li><li>Prognozowanie</li><li>Wizualizacja danych</li>
+          </ul>
+          <ul>
+            <li>Obróbka dużych zbiorów danych w <b>SQL</b> i <b>Pythonie</b>.</li>
+            <li>Modele predykcyjne szacujące przyszłe przychody na podstawie danych historycznych i trendów rynkowych.</li>
+            <li>Raporty i wizualizacje wspierające planowanie strategiczne i decyzje biznesowe.</li>
+          </ul>
+        </article>
       </section>
     </main>
 

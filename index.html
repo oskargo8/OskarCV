@@ -68,7 +68,6 @@
               <li>Handled reallocations, reversals, rejections and credit notes, communicating in English with international stakeholders.</li>
               <li>Built a Power Automate Desktop workflow linking Excel input with repetitive operations in Starscape, including exception handling.</li>
             </ul>
-            <a class="more" href="publicis-resources.html">Full scope of work →</a>
           </li>
 
           <li>
@@ -121,26 +120,63 @@
 
       <section>
         <h2>Projects</h2>
-        <div class="project">
-          <h3>La Liga 2026/27 match prediction <span class="dates">· 2026–2027</span></h3>
-          <p>Master's thesis project: reproducible pipeline comparing Elo, Dixon–Coles, logistic regression and LightGBM for 1X2 and goal forecasts, with Monte Carlo season simulation, walk-forward validation and a live, ex-ante evaluation.</p>
-          <div class="stack">Python · scikit-learn · LightGBM · SHAP · GitHub Actions</div>
-        </div>
-        <div class="project">
-          <h3>Autoencoder anomaly detection <span class="dates">· 2024</span></h3>
-          <p>Trained an autoencoder to reconstruct typical records, then flagged anomalies by reconstruction error – separating normal from suspicious cases without labels.</p>
-          <div class="stack">Python · PySpark · Databricks</div>
-        </div>
-        <div class="project">
-          <h3>Analysis of Polish ultramarathons <span class="dates">· 2023</span></h3>
-          <p>Participant demographics, market trends and performance metrics, with a final report and recommendations for race organisers.</p>
-          <div class="stack">Python · statistics · data visualisation</div>
-        </div>
-        <div class="project">
-          <h3>Online sports retail revenue forecast <span class="dates">· 2023</span></h3>
-          <p>Revenue forecasting from historical data and market trends, predictive models and decision-support reporting.</p>
-          <div class="stack">Python · SQL</div>
-        </div>
+        <article class="project">
+          <div class="role-head">
+            <h3>La Liga 2026/27 match prediction · <span class="kind">Master's thesis</span></h3>
+            <span class="dates">2026 – 2027</span>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>Python</li><li>pandas</li><li>NumPy</li><li>SciPy</li><li>scikit-learn</li><li>LightGBM</li><li>matplotlib</li><li>pytest</li><li>GitHub Actions</li>
+          </ul>
+          <ul>
+            <li>Data pipeline in <b>Python / pandas</b> merging match results, shot statistics and squad market values into leak-free pre-match features.</li>
+            <li>Compared Elo and a Dixon–Coles model (maximum likelihood in <b>SciPy</b>) with logistic regression (<b>scikit-learn</b>) and gradient boosting (<b>LightGBM</b>); walk-forward validation, RPS, log-loss, Brier score and calibration.</li>
+            <li>Monte Carlo simulation of the final league table in <b>NumPy</b>; charts in <b>matplotlib</b>.</li>
+            <li>Automated with <b>GitHub Actions</b> (forecast update twice a week, tests in <b>pytest</b>); forecasts are committed before the matches, so the evaluation is fully ex ante.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>Autoencoder anomaly detection</h3>
+            <span class="dates">2024</span>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>Python</li><li>PySpark</li><li>Databricks</li><li>Autoencoder</li><li>Unsupervised learning</li>
+          </ul>
+          <ul>
+            <li>Large-scale data preparation with <b>PySpark</b> on <b>Databricks</b>.</li>
+            <li>Trained an <b>autoencoder</b> neural network in <b>Python</b> to reconstruct typical records; anomalies flagged by high reconstruction error.</li>
+            <li>Separates normal from suspicious cases without labelled data – the same idea used in fraud and AML screening.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>Analysis of Polish ultramarathons</h3>
+            <span class="dates">2023</span>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>Python</li><li>Statistical analysis</li><li>Data visualisation</li><li>Reporting</li>
+          </ul>
+          <ul>
+            <li>Extracted and cleaned raw race results in <b>Python</b>.</li>
+            <li>Statistical analysis of participant demographics, market trends and performance metrics, presented in visualisations.</li>
+            <li>Final report with key insights and recommendations for race organisers.</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="role-head">
+            <h3>Online sports retail revenue forecast</h3>
+            <span class="dates">2023</span>
+          </div>
+          <ul class="tech" aria-label="Technologies">
+            <li>Python</li><li>SQL</li><li>Predictive modelling</li><li>Forecasting</li><li>Data visualisation</li>
+          </ul>
+          <ul>
+            <li>Data manipulation on large datasets with <b>SQL</b> and <b>Python</b>.</li>
+            <li>Predictive models estimating future revenue from historical data and market trends.</li>
+            <li>Reports and visualisations supporting strategic planning and business decisions.</li>
+          </ul>
+        </article>
       </section>
     </main>
 
