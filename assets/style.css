@@ -77,4 +77,26 @@ h4{font:500 11.5px 'JetBrains Mono',monospace;color:#7d848b;text-transform:upper
   .award{color:#333}.award strong{color:#111}
   .more{color:#0f7a68}
   code{color:#0f7a68}
+
+  /* --- compact: fit on 2 A4 pages --- */
+  @page{margin:9mm 9mm}
+  body{font-size:8.4pt;line-height:1.36}
+  .page{grid-template-columns:47mm 1fr}
+  .top{padding:0 5mm 3mm 0}.side{padding:0 5mm 0 0}main{padding-left:5mm}
+  h1{font-size:18pt}.headline{margin-top:6px}.contact{line-height:1.6}
+  h2{margin-bottom:5px;font-size:8pt}.side h2{margin-bottom:5px}
+  .sec+.sec{margin-top:10px}
+  .lede{font-size:8.6pt;line-height:1.42}
+  .entry{grid-template-columns:20mm 1fr;gap:3mm;padding:4px 0}
+  .when{font-size:7.4pt;line-height:1.5}
+  h3{font-size:9pt}.org,.kind{font-size:7.6pt;margin-top:0}
+  .pts{margin-top:2px;padding-left:12px}.pts li{margin:1px 0}
+  .tech{margin-top:3px;gap:2px}.tech li{font-size:6.8pt;padding:0 4px;line-height:1.45}
+  .more{margin-top:3px;font-size:7.4pt}
+  h4{margin:6px 0 3px;font-size:7pt}.tags{gap:3px}.tags li{font-size:7pt;padding:0 5px}
+  .langs li{padding:2px 0;font-size:8pt}.award{font-size:8pt}
+  .sec:nth-of-type(3) .entry{break-inside:auto}
+  .pts li,.tech,.what>h3,.org,.kind{break-inside:avoid}
+  .what>h3,.kind,.org,.tech{break-after:avoid}
+  .lvl{font-size:7.6pt}
 }
